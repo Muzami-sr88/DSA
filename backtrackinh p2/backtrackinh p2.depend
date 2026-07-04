@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1748512024 source:c:\users\m-soft\documents\ffoutput\backtrackinh p2\main.cpp
+	<iostream>
+	<string>
+	<vector>
+

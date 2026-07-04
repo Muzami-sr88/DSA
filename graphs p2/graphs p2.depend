@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1733759448 source:c:\users\m-soft\documents\ffoutput\graphs p1\main.cpp
+	<iostream>
+	<queue>
+	<vector>
+	<list>
+
+1733931145 source:c:\users\m-soft\documents\ffoutput\graphs p2\main.cpp
+	<iostream>
+	<queue>
+	<vector>
+	<list>
+

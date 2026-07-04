@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1744515961 source:c:\users\m-soft\documents\ffoutput\binary tree p1\main.cpp
+	<iostream>
+	<queue>
+	<map>
+	<string>
+	<vector>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1726841147 source:c:\users\m-soft\documents\ffoutput\stack question\main.cpp
+	<iostream>
+	<string>
+	<stack>
+

@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1729689479 source:c:\users\m-soft\documents\ffoutput\stack part 2\main.cpp
+	<iostream>
+	<string>
+	<stack>
+	<string>
+	<vector>
+

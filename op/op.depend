@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1718532003 source:c:\users\m-soft\documents\ffoutput\op\main.c
+	<stdio.h>
+	<stdlib.h>
+

@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1733239600 source:c:\users\m-soft\documents\ffoutput\hashing p1\main.cpp
+	<iostream>
+	<unordered_map>
+	<map>
+	<unordered_set>
+	<set>
+	<vector>
+

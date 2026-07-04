@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1727532147 source:c:\users\m-soft\documents\ffoutput\heap p1\main.cpp
+	<iostream>
+	<queue>
+	<vector>
+

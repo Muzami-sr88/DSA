@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1745166452 source:c:\users\m-soft\documents\ffoutput\dp p2\main.cpp
+	<iostream>
+	<vector>
+	<iostream>
+	<vector>
+	<string>
+	<cctype>
+	<algorithm>
+

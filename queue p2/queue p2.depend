@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1727089452 source:c:\users\m-soft\documents\ffoutput\queue p2\main.cpp
+	<iostream>
+	<queue>
+

@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1748689587 source:c:\users\m-soft\documents\ffoutput\graphs p1\main.cpp
+	<iostream>
+	<queue>
+	<vector>
+	<list>
+

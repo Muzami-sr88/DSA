@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1725275697 source:c:\users\m-soft\documents\ffoutput\vectors\main.cpp
+	<iostream>
+	<vector>
+
