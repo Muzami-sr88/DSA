@@ -149,6 +149,7 @@ void removecycle(Node* head)
         return;
     }
     slow=head;
+
     if(slow==fast)
     {
         while(fast->next!=slow)
@@ -164,12 +165,13 @@ void removecycle(Node* head)
 
         while(slow!=fast)
         {
+
             slow=slow->next;
             prev=fast;
             fast=fast->next;
 
         }
-        prev->next=NULL;
+        fast->next=NULL;
     }
 }
 
@@ -200,12 +202,12 @@ Node* merges(Node* left,Node* right)
         i=i->next;
     }
 
-
     while(j!=NULL)
     {
-        ans.push_back(i->data);
+        ans.push_back(j->data);
         j=j->next;
     }
+
     return ans.head;
 }
 
@@ -221,11 +223,14 @@ Node* splitatmid(Node* head)
         slow=slow->next;
         fast=fast->next->next;
     }
+
     if(prev!=NULL)
     {
         prev->next=NULL;
     }
+
     return slow;
+
 }
 
 Node*  merge_sort(Node* head)
@@ -234,6 +239,7 @@ Node*  merge_sort(Node* head)
     {
         return head;
     }
+
 
     Node* righthead=splitatmid(head);
     Node* left= merge_sort(head);//left
@@ -249,7 +255,7 @@ int main()
 
     List l1;
     l1.push_back(4);
-    l1.push_back(3);
+    l1.push_back(85);
     l1.push_back(2);
     l1.push_back(1);
 
@@ -260,8 +266,10 @@ int main()
     // l1.printlist(l1.head);
     // l1.iscycle(l1.head);
     // removecycle(l1.head);
-    l1.printlist(l1.head);
-    l1.head=merge_sort(l1.head);
-    l1.printlist(l1.head);
+    //l1.printlist(l1.head);
+    //l1.head=merge_sort(l1.head);
+    //l1.printlist(l1.head);
+   // l1.head=merge_sort(l1.head);
+     l1.printlist(l1.head);
     return 0;
 };
